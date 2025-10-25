@@ -1,0 +1,31 @@
+# Core dependencies
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# AI/ML Libraries
+openai>=1.0.0
+anthropic>=0.8.0
+transformers>=4.35.0
+torch>=2.1.0
+
+# Data processing
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# API Framework
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# Database
+sqlalchemy>=2.0.0
+alembic>=1.12.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-asyncio>=0.21.0
+
+# Utilities
+python-dateutil>=2.8.0
+requests>=2.31.0
